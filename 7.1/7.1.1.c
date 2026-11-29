@@ -3,7 +3,7 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include <Windows.h>
-
+//изменения 1
 int main() {
     SetConsoleCP(1251);        
     SetConsoleOutputCP(1251);  

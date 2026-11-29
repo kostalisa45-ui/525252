@@ -4,6 +4,7 @@
 #include <stdio.h>
 #include <Windows.h>
 //изменения 1
+//изменения 2
 int main() {
     SetConsoleCP(1251);        
     SetConsoleOutputCP(1251);  
